@@ -1,0 +1,515 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project Xinyu.xcodeproj -scheme Xinyu -configuration Release -sdk iphoneos -derivedDataPath build_device CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= clean build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    SDKROOT = iphoneos26.5
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:8dacdbcf17e4f1f7497de460313b4d9468827c88, name:My Mac }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+{ platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:0A8B5A05-473E-40AA-8581-CF4CA6507C93, OS:26.2, name:Apple Vision Pro }
+{ platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:A83AB5E7-599C-475B-AB87-E62E63AE27C9, OS:26.4.1, name:Apple Vision Pro }
+{ platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:7B5CA1FE-12DE-46A9-A94B-695C8B5A9EE3, OS:26.5, name:Apple Vision Pro }
+{ platform:iOS Simulator, arch:arm64, id:0BAF49C7-5DE3-4DE5-9503-7412C4D6B6D9, OS:26.2, name:iPad (A16) }
+{ platform:iOS Simulator, arch:x86_64, id:0BAF49C7-5DE3-4DE5-9503-7412C4D6B6D9, OS:26.2, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:1658FB41-C90F-4815-A05A-4DD5D1C9B9DE, OS:26.4.1, name:iPad (A16) }
+{ platform:iOS Simulator, arch:x86_64, id:1658FB41-C90F-4815-A05A-4DD5D1C9B9DE, OS:26.4.1, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:B162E23C-3E15-4C71-AEEE-BEE2161DE1D6, OS:26.5, name:iPad (A16) }
+{ platform:iOS Simulator, arch:x86_64, id:B162E23C-3E15-4C71-AEEE-BEE2161DE1D6, OS:26.5, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:DE5242E5-94C1-421C-8F4B-168FC0B70BB4, OS:26.2, name:iPad Air 11-inch (M3) }
+{ platform:iOS Simulator, arch:x86_64, id:DE5242E5-94C1-421C-8F4B-168FC0B70BB4, OS:26.2, name:iPad Air 11-inch (M3) }
+{ platform:iOS Simulator, arch:arm64, id:71EE1B96-899F-400E-ABEA-5035C295FC70, OS:26.4.1, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:71EE1B96-899F-400E-ABEA-5035C295FC70, OS:26.4.1, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:BB674A5A-607E-47FD-9BFA-9830B6BE4534, OS:26.5, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:BB674A5A-607E-47FD-9BFA-9830B6BE4534, OS:26.5, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:D2D091E3-4C6B-409F-B568-FF406E5AE898, OS:26.2, name:iPad Air 13-inch (M3) }
+{ platform:iOS Simulator, arch:x86_64, id:D2D091E3-4C6B-409F-B568-FF406E5AE898, OS:26.2, name:iPad Air 13-inch (M3) }
+{ platform:iOS Simulator, arch:arm64, id:5B1E02B2-F4CB-4D99-990C-10F6FEE8FA43, OS:26.4.1, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:5B1E02B2-F4CB-4D99-990C-10F6FEE8FA43, OS:26.4.1, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:509F0A29-898E-4AF4-9C04-5331C4B2EE30, OS:26.5, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:509F0A29-898E-4AF4-9C04-5331C4B2EE30, OS:26.5, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:2897D55B-D852-4AE1-B583-58719982232E, OS:26.2, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:2897D55B-D852-4AE1-B583-58719982232E, OS:26.2, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:411FBA9D-9BF5-44E5-A201-E88DF2BA7C73, OS:26.4.1, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:411FBA9D-9BF5-44E5-A201-E88DF2BA7C73, OS:26.4.1, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:E52FF063-C6C6-41ED-ABC5-DCA85E02BEF5, OS:26.5, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:E52FF063-C6C6-41ED-ABC5-DCA85E02BEF5, OS:26.5, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:B7280DEA-8D5A-496C-B84F-F991F229C2BA, OS:26.2, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:B7280DEA-8D5A-496C-B84F-F991F229C2BA, OS:26.2, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:DA68B69B-3108-4305-BDA3-B1FDAE162398, OS:26.4.1, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:DA68B69B-3108-4305-BDA3-B1FDAE162398, OS:26.4.1, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:343DA99A-2BE9-4B14-ABDE-71E313ACE11F, OS:26.2, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:x86_64, id:343DA99A-2BE9-4B14-ABDE-71E313ACE11F, OS:26.2, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:DF189F80-41F7-43C9-99E1-93BF2AFDA36F, OS:26.4.1, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:x86_64, id:DF189F80-41F7-43C9-99E1-93BF2AFDA36F, OS:26.4.1, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:ED1E37F8-36C5-4898-8ABF-EE702F531759, OS:26.5, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:x86_64, id:ED1E37F8-36C5-4898-8ABF-EE702F531759, OS:26.5, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:9BCEBB3C-0C28-41F3-AB47-A863C2F4A483, OS:26.2, name:iPhone 16e }
+{ platform:iOS Simulator, arch:x86_64, id:9BCEBB3C-0C28-41F3-AB47-A863C2F4A483, OS:26.2, name:iPhone 16e }
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:6A1F4BAF-CA7C-40DC-94DF-F7EC156912F4, OS:26.4.1, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:6A1F4BAF-CA7C-40DC-94DF-F7EC156912F4, OS:26.4.1, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:E532DC3C-15C7-4959-93EC-4FB8FC0D4585, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:E532DC3C-15C7-4959-93EC-4FB8FC0D4585, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:74815C59-F2D8-41E2-BEEC-1E9FF785356A, OS:26.4.1, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:74815C59-F2D8-41E2-BEEC-1E9FF785356A, OS:26.4.1, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:FE35E0E6-E9D0-43D9-B622-8DC82794E7D8, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:FE35E0E6-E9D0-43D9-B622-8DC82794E7D8, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:20185151-E8A6-4B57-9FE6-C348195A2EB0, OS:26.4.1, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:20185151-E8A6-4B57-9FE6-C348195A2EB0, OS:26.4.1, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:0CB5E252-4DEF-4257-B57F-E18389ADE198, OS:26.4.1, name:iPhone 17e }
+{ platform:iOS Simulator, arch:x86_64, id:0CB5E252-4DEF-4257-B57F-E18389ADE198, OS:26.4.1, name:iPhone 17e }
+{ platform:iOS Simulator, arch:arm64, id:A1A70056-8531-4E08-904B-B405ED12AC34, OS:26.5, name:iPhone 17e }
+{ platform:iOS Simulator, arch:x86_64, id:A1A70056-8531-4E08-904B-B405ED12AC34, OS:26.5, name:iPhone 17e }
+{ platform:iOS Simulator, arch:arm64, id:16682C28-2453-4BAF-9691-5EC066D0EB9D, OS:26.2, name:iPhone Air }
+{ platform:iOS Simulator, arch:x86_64, id:16682C28-2453-4BAF-9691-5EC066D0EB9D, OS:26.2, name:iPhone Air }
+{ platform:iOS Simulator, arch:arm64, id:789839E7-CB1D-4DDE-8701-96FD8F0F6E4D, OS:26.4.1, name:iPhone Air }
+{ platform:iOS Simulator, arch:x86_64, id:789839E7-CB1D-4DDE-8701-96FD8F0F6E4D, OS:26.4.1, name:iPhone Air }
+{ platform:iOS Simulator, arch:arm64, id:6021438A-F2FE-4FAB-8823-F0743BA54C91, OS:26.5, name:iPhone Air }
+{ platform:iOS Simulator, arch:x86_64, id:6021438A-F2FE-4FAB-8823-F0743BA54C91, OS:26.5, name:iPhone Air }
+note: Using codesigning identity override: 
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+** CLEAN SUCCEEDED **
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:8dacdbcf17e4f1f7497de460313b4d9468827c88, name:My Mac }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+{ platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:0A8B5A05-473E-40AA-8581-CF4CA6507C93, OS:26.2, name:Apple Vision Pro }
+{ platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:A83AB5E7-599C-475B-AB87-E62E63AE27C9, OS:26.4.1, name:Apple Vision Pro }
+{ platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:7B5CA1FE-12DE-46A9-A94B-695C8B5A9EE3, OS:26.5, name:Apple Vision Pro }
+{ platform:iOS Simulator, arch:arm64, id:0BAF49C7-5DE3-4DE5-9503-7412C4D6B6D9, OS:26.2, name:iPad (A16) }
+{ platform:iOS Simulator, arch:x86_64, id:0BAF49C7-5DE3-4DE5-9503-7412C4D6B6D9, OS:26.2, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:1658FB41-C90F-4815-A05A-4DD5D1C9B9DE, OS:26.4.1, name:iPad (A16) }
+{ platform:iOS Simulator, arch:x86_64, id:1658FB41-C90F-4815-A05A-4DD5D1C9B9DE, OS:26.4.1, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:B162E23C-3E15-4C71-AEEE-BEE2161DE1D6, OS:26.5, name:iPad (A16) }
+{ platform:iOS Simulator, arch:x86_64, id:B162E23C-3E15-4C71-AEEE-BEE2161DE1D6, OS:26.5, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:DE5242E5-94C1-421C-8F4B-168FC0B70BB4, OS:26.2, name:iPad Air 11-inch (M3) }
+{ platform:iOS Simulator, arch:x86_64, id:DE5242E5-94C1-421C-8F4B-168FC0B70BB4, OS:26.2, name:iPad Air 11-inch (M3) }
+{ platform:iOS Simulator, arch:arm64, id:71EE1B96-899F-400E-ABEA-5035C295FC70, OS:26.4.1, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:71EE1B96-899F-400E-ABEA-5035C295FC70, OS:26.4.1, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:BB674A5A-607E-47FD-9BFA-9830B6BE4534, OS:26.5, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:BB674A5A-607E-47FD-9BFA-9830B6BE4534, OS:26.5, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:D2D091E3-4C6B-409F-B568-FF406E5AE898, OS:26.2, name:iPad Air 13-inch (M3) }
+{ platform:iOS Simulator, arch:x86_64, id:D2D091E3-4C6B-409F-B568-FF406E5AE898, OS:26.2, name:iPad Air 13-inch (M3) }
+{ platform:iOS Simulator, arch:arm64, id:5B1E02B2-F4CB-4D99-990C-10F6FEE8FA43, OS:26.4.1, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:5B1E02B2-F4CB-4D99-990C-10F6FEE8FA43, OS:26.4.1, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:509F0A29-898E-4AF4-9C04-5331C4B2EE30, OS:26.5, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:x86_64, id:509F0A29-898E-4AF4-9C04-5331C4B2EE30, OS:26.5, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:2897D55B-D852-4AE1-B583-58719982232E, OS:26.2, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:2897D55B-D852-4AE1-B583-58719982232E, OS:26.2, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:411FBA9D-9BF5-44E5-A201-E88DF2BA7C73, OS:26.4.1, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:411FBA9D-9BF5-44E5-A201-E88DF2BA7C73, OS:26.4.1, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:E52FF063-C6C6-41ED-ABC5-DCA85E02BEF5, OS:26.5, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:E52FF063-C6C6-41ED-ABC5-DCA85E02BEF5, OS:26.5, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:B7280DEA-8D5A-496C-B84F-F991F229C2BA, OS:26.2, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:B7280DEA-8D5A-496C-B84F-F991F229C2BA, OS:26.2, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:DA68B69B-3108-4305-BDA3-B1FDAE162398, OS:26.4.1, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:DA68B69B-3108-4305-BDA3-B1FDAE162398, OS:26.4.1, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:343DA99A-2BE9-4B14-ABDE-71E313ACE11F, OS:26.2, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:x86_64, id:343DA99A-2BE9-4B14-ABDE-71E313ACE11F, OS:26.2, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:DF189F80-41F7-43C9-99E1-93BF2AFDA36F, OS:26.4.1, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:x86_64, id:DF189F80-41F7-43C9-99E1-93BF2AFDA36F, OS:26.4.1, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:ED1E37F8-36C5-4898-8ABF-EE702F531759, OS:26.5, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:x86_64, id:ED1E37F8-36C5-4898-8ABF-EE702F531759, OS:26.5, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:9BCEBB3C-0C28-41F3-AB47-A863C2F4A483, OS:26.2, name:iPhone 16e }
+{ platform:iOS Simulator, arch:x86_64, id:9BCEBB3C-0C28-41F3-AB47-A863C2F4A483, OS:26.2, name:iPhone 16e }
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:6A1F4BAF-CA7C-40DC-94DF-F7EC156912F4, OS:26.4.1, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:6A1F4BAF-CA7C-40DC-94DF-F7EC156912F4, OS:26.4.1, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:E532DC3C-15C7-4959-93EC-4FB8FC0D4585, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:E532DC3C-15C7-4959-93EC-4FB8FC0D4585, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:74815C59-F2D8-41E2-BEEC-1E9FF785356A, OS:26.4.1, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:74815C59-F2D8-41E2-BEEC-1E9FF785356A, OS:26.4.1, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:FE35E0E6-E9D0-43D9-B622-8DC82794E7D8, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:FE35E0E6-E9D0-43D9-B622-8DC82794E7D8, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:20185151-E8A6-4B57-9FE6-C348195A2EB0, OS:26.4.1, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:20185151-E8A6-4B57-9FE6-C348195A2EB0, OS:26.4.1, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:0CB5E252-4DEF-4257-B57F-E18389ADE198, OS:26.4.1, name:iPhone 17e }
+{ platform:iOS Simulator, arch:x86_64, id:0CB5E252-4DEF-4257-B57F-E18389ADE198, OS:26.4.1, name:iPhone 17e }
+{ platform:iOS Simulator, arch:arm64, id:A1A70056-8531-4E08-904B-B405ED12AC34, OS:26.5, name:iPhone 17e }
+{ platform:iOS Simulator, arch:x86_64, id:A1A70056-8531-4E08-904B-B405ED12AC34, OS:26.5, name:iPhone 17e }
+{ platform:iOS Simulator, arch:arm64, id:16682C28-2453-4BAF-9691-5EC066D0EB9D, OS:26.2, name:iPhone Air }
+{ platform:iOS Simulator, arch:x86_64, id:16682C28-2453-4BAF-9691-5EC066D0EB9D, OS:26.2, name:iPhone Air }
+{ platform:iOS Simulator, arch:arm64, id:789839E7-CB1D-4DDE-8701-96FD8F0F6E4D, OS:26.4.1, name:iPhone Air }
+{ platform:iOS Simulator, arch:x86_64, id:789839E7-CB1D-4DDE-8701-96FD8F0F6E4D, OS:26.4.1, name:iPhone Air }
+{ platform:iOS Simulator, arch:arm64, id:6021438A-F2FE-4FAB-8823-F0743BA54C91, OS:26.5, name:iPhone Air }
+{ platform:iOS Simulator, arch:x86_64, id:6021438A-F2FE-4FAB-8823-F0743BA54C91, OS:26.5, name:iPhone Air }
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Xinyu' in project 'Xinyu' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/xinyu/xinyu/Xinyu/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 798a22411d81a90b7ddbd81692caf675
+Build description path: /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/XCBuildData/798a22411d81a90b7ddbd81692caf675.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/xinyu/xinyu/build_device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/xinyu/xinyu/build_device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/xinyu/xinyu/build_device/Build/Products
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xinyu/xinyu/build_device/Build/Products
+
+CreateBuildDirectory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu-0ba3c4eb3a7e5bf70c48505d498b8782-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu-0ba3c4eb3a7e5bf70c48505d498b8782-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/xinyu/xinyu/Xinyu.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.hmap (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.DependencyStaticMetadataFileList (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.DependencyMetadataFileList (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-project-headers.hmap (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-own-target-headers.hmap (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-generated-files.hmap (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-all-target-headers.hmap (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-all-non-framework-target-headers.hmap (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_const_extract_protocols.json (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftFileList (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftConstValuesFileList (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.LinkFileList (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-OutputFileMap.json (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    write-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-OutputFileMap.json
+
+MkDir /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /bin/mkdir -p /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app
+
+MkDir /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/unthinned (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /bin/mkdir -p /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/thinned (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /bin/mkdir -p /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/xinyu/xinyu/Xinyu/Assets.xcassets (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/xinyu/xinyu/Xinyu/Assets.xcassets --compile /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region zh_CN --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier com.xinyu.coupleplay --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/tasks.json /Users/runner/work/xinyu/xinyu/Xinyu/Resources/tasks.json (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/xinyu/xinyu/Xinyu/Resources/tasks.json /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app /Users/runner/work/xinyu/xinyu/Xinyu/Assets.xcassets (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/xinyu/xinyu/Xinyu/Assets.xcassets --compile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region zh_CN --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Xinyu normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Xinyu -O -whole-module-optimization @/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -F /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64 -c -num-threads 5 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xinyu/xinyu/build_device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-generated-files.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-own-target-headers.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-project-headers.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-Swift.h -working-directory /Users/runner/work/xinyu/xinyu -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation Xinyu normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Xinyu -O -whole-module-optimization @/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -F /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64 -c -num-threads 5 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xinyu/xinyu/build_device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-generated-files.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-own-target-headers.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-project-headers.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-Swift.h -working-directory /Users/runner/work/xinyu/xinyu -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ptrcheck-DD5RLMB6VH0B6YKBUI8R109GM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdarg-7HJ3PWSWONZGW82CGO1Q81ATD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_AvailabilityInternal-8Y7C79TFU1VJ67Y409K08H0S8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stddef-1IZBA7BU8EDW6NU7WLVQNNVM2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_SwiftConcurrencyShims-6QK8663LIV1Q7VZPJ2IGI0X1G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ptrauth-6JPCNLHLFJ7755OZ3HPHKOBJZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/SwiftShims-9TZ8REQ6BEEQPXOIY37YIV079.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdbool-9F7ZWHYNYURRTO6AXA02A8Y2T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_DarwinFoundation1-DXPCESOAOCCQLM1XG5HDZJRPI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/DeveloperToolsSupport-ECQWWJM2EY5JH3MQ9E2E5GPLY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_float-DZT4WIVYUX8GTG5DYATMR2YIH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_limits-D40VE5Z556E92YXP3053D7RW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_DarwinFoundation2-EO1BGRTJKH93KV8G12VUXWCB8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/sys_types-B087G4GYXA0UE4OYSVMBDYZBR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdint-C7K69NYWZWTWG0KCY86GT9ZIR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_tgmath-EDOWM5YDXY0H21IG89GK3X816.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_DarwinFoundation3-83OED4CJ8353LGHR4P5AKOXNM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdatomic-AFJH832Q4G9J7093084CA1A9C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_intrinsics-AHVB9QVOF0AZEYV11ABPTLFNI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_inttypes-RAYX9Z4B7INGZT69ETKCE7P7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Darwin-DXFHUKXMBXRWWFG06BQG1J86S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/simd-4Y1DA9G0G69KRKCVY51176OAZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ObjectiveC-8THMNW846SS2CXVS7F186DC3D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/MachO-8LM5HL58AYMBCHK5YWPNX14RN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/os_object-1K1T88OD4JIYBRFFUZOOW1EWA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/os_workgroup-46S4P47EB0JD5QCQCZ6L1AFYE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Spatial-2LYUDSXF7EDP0RABY78D9SP7G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Dispatch-4J1YDG8RRWMNNB0O0KN8MM5OY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreFoundation-C84EU2CM5B4U0AS5GZLKLI0B6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/XPC-FI1QGNB986BH2QP3F1R0J4EO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/os-MAR41ECCFHLGFPP0W48RC0JM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Security-ES7KAIQ3386RBTCV2Q0LBO40N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CFNetwork-A7S0QXA48OXE3I3IT1EZS0YEC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreGraphics-4FXILGJ5BMDEKT0KIAYFNQS6Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Foundation-2ASZIVTTUL0SDNZLNG2J2SKFG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreText-E81S5CQEOHU1W8X8Y13ZAWTK3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ImageIO-18V8HCMU6NP298RUFDF74ESJS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UIUtilities-8UA7Z4LRQXZMJVO3EH17TJKU2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UserNotifications-8SJTEHUTUEFFCAF062L903FYZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Symbols-6S4BOECJYPRP1O9CKDSM6MRJL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/FileProvider-8TQKT72G6HM2SVKNK4MN3L9RN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UniformTypeIdentifiers-4WKWG2DR6GN9MJMC0CGD2M8EH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/DataDetection-A22OB1C6KUVH50I5UZ3GR3OCW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/IOSurface-JQ52IGY6OYER53Z9DLIA5R97.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreData-46KUMY2UVDONWANALGDXFVFEG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Accessibility-B171TAQYPS9E18ZPQ9IQO71TD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/OSLog-BNTSHF69E4OCC9YRRJMLV9WCW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreTransferable-5Q6DLHFJ5Q7XGG939L3M3TZ69.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Metal-B5YRHTPCX57CHVMR5DXLDTAED.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/OpenGLES-7S2K0NHNGJ1WFVMTNG46U36M8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreVideo-EXW1ORG586TI9YIZ72PZJ97HD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/QuartzCore-DZNE2GQWYSGPE1DYQS5ZJKXTZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreImage-D5RY5IRDAB4SM5PADAGODX8ZU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/SwiftUICore-EOLI4GBGSF5PGTEF4NRRW7BR5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UIKit-BPIHEPCZKX4SBVKGA417LB9R8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/SwiftUI-7QCBVVJF17BKU89HDRC0XPAA3.pcm
+
+SwiftCompile normal arm64 Compiling\ XinyuApp.swift,\ GameModels.swift,\ TaskBank.swift,\ DemoMode.swift,\ DemoPreviewRootView.swift,\ CoupleStore.swift,\ Palette.swift,\ GlassComponents.swift,\ HomeView.swift,\ SettingsSheetView.swift,\ CoupleSetupView.swift,\ CoupleEntryFlow.swift,\ TruthDareView.swift,\ BoardGameViewModel.swift,\ BoardGameView.swift,\ BoardCellView.swift,\ BoardTaskSheetView.swift,\ DiceView.swift,\ WinnerOverlayView.swift,\ PlayerBadgeView.swift,\ AdultGateView.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/xinyu/xinyu/Xinyu/XinyuApp.swift /Users/runner/work/xinyu/xinyu/Xinyu/Models/GameModels.swift /Users/runner/work/xinyu/xinyu/Xinyu/Services/TaskBank.swift /Users/runner/work/xinyu/xinyu/Xinyu/Services/DemoMode.swift /Users/runner/work/xinyu/xinyu/Xinyu/Services/DemoPreviewRootView.swift /Users/runner/work/xinyu/xinyu/Xinyu/State/CoupleStore.swift /Users/runner/work/xinyu/xinyu/Xinyu/Theme/Palette.swift /Users/runner/work/xinyu/xinyu/Xinyu/Theme/GlassComponents.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/HomeView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/SettingsSheetView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/CoupleSetupView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/CoupleEntryFlow.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/TruthDareView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Board/BoardGameViewModel.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Board/BoardGameView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Board/BoardCellView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Board/BoardTaskSheetView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Board/DiceView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Board/WinnerOverlayView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Components/PlayerBadgeView.swift /Users/runner/work/xinyu/xinyu/Xinyu/Views/Components/AdultGateView.swift /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/QuartzCore-DZNE2GQWYSGPE1DYQS5ZJKXTZ.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/FileProvider-8TQKT72G6HM2SVKNK4MN3L9RN.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ptrauth-6JPCNLHLFJ7755OZ3HPHKOBJZ.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_DarwinFoundation2-EO1BGRTJKH93KV8G12VUXWCB8.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Foundation-2ASZIVTTUL0SDNZLNG2J2SKFG.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdarg-7HJ3PWSWONZGW82CGO1Q81ATD.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreImage-D5RY5IRDAB4SM5PADAGODX8ZU.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Accessibility-B171TAQYPS9E18ZPQ9IQO71TD.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Spatial-2LYUDSXF7EDP0RABY78D9SP7G.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CFNetwork-A7S0QXA48OXE3I3IT1EZS0YEC.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Metal-B5YRHTPCX57CHVMR5DXLDTAED.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdbool-9F7ZWHYNYURRTO6AXA02A8Y2T.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/simd-4Y1DA9G0G69KRKCVY51176OAZ.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/IOSurface-JQ52IGY6OYER53Z9DLIA5R97.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/SwiftShims-9TZ8REQ6BEEQPXOIY37YIV079.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreFoundation-C84EU2CM5B4U0AS5GZLKLI0B6.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_AvailabilityInternal-8Y7C79TFU1VJ67Y409K08H0S8.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/DeveloperToolsSupport-ECQWWJM2EY5JH3MQ9E2E5GPLY.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_SwiftConcurrencyShims-6QK8663LIV1Q7VZPJ2IGI0X1G.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Dispatch-4J1YDG8RRWMNNB0O0KN8MM5OY.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreGraphics-4FXILGJ5BMDEKT0KIAYFNQS6Q.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreTransferable-5Q6DLHFJ5Q7XGG939L3M3TZ69.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdatomic-AFJH832Q4G9J7093084CA1A9C.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ImageIO-18V8HCMU6NP298RUFDF74ESJS.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ptrcheck-DD5RLMB6VH0B6YKBUI8R109GM.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stdint-C7K69NYWZWTWG0KCY86GT9ZIR.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Security-ES7KAIQ3386RBTCV2Q0LBO40N.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/os_object-1K1T88OD4JIYBRFFUZOOW1EWA.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreData-46KUMY2UVDONWANALGDXFVFEG.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Darwin-DXFHUKXMBXRWWFG06BQG1J86S.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/sys_types-B087G4GYXA0UE4OYSVMBDYZBR.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UserNotifications-8SJTEHUTUEFFCAF062L903FYZ.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_DarwinFoundation3-83OED4CJ8353LGHR4P5AKOXNM.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/os_workgroup-46S4P47EB0JD5QCQCZ6L1AFYE.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_limits-D40VE5Z556E92YXP3053D7RW.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Symbols-6S4BOECJYPRP1O9CKDSM6MRJL.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/os-MAR41ECCFHLGFPP0W48RC0JM.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UIKit-BPIHEPCZKX4SBVKGA417LB9R8.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_DarwinFoundation1-DXPCESOAOCCQLM1XG5HDZJRPI.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/OSLog-BNTSHF69E4OCC9YRRJMLV9WCW.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_stddef-1IZBA7BU8EDW6NU7WLVQNNVM2.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/MachO-8LM5HL58AYMBCHK5YWPNX14RN.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/OpenGLES-7S2K0NHNGJ1WFVMTNG46U36M8.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UniformTypeIdentifiers-4WKWG2DR6GN9MJMC0CGD2M8EH.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_tgmath-EDOWM5YDXY0H21IG89GK3X816.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreText-E81S5CQEOHU1W8X8Y13ZAWTK3.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_intrinsics-AHVB9QVOF0AZEYV11ABPTLFNI.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/DataDetection-A22OB1C6KUVH50I5UZ3GR3OCW.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_inttypes-RAYX9Z4B7INGZT69ETKCE7P7.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/SwiftUICore-EOLI4GBGSF5PGTEF4NRRW7BR5.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/ObjectiveC-8THMNW846SS2CXVS7F186DC3D.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/_Builtin_float-DZT4WIVYUX8GTG5DYATMR2YIH.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/XPC-FI1QGNB986BH2QP3F1R0J4EO.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/UIUtilities-8UA7Z4LRQXZMJVO3EH17TJKU2.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/SwiftUI-7QCBVVJF17BKU89HDRC0XPAA3.pcm /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/CoreVideo-EXW1ORG586TI9YIZ72PZJ97HD.pcm /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-dependencies-1.json (in target 'Xinyu' from project 'Xinyu')
+CompileSwift normal arm64 (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    
+
+LinkAssetCatalog /Users/runner/work/xinyu/xinyu/Xinyu/Assets.xcassets (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-linkAssetCatalog --thinned /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app --plist-output /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/AppIcon60x60@2x.png (in target 'Xinyu' from project 'Xinyu')
+note: Emplaced /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Assets.car (in target 'Xinyu' from project 'Xinyu')
+
+ProcessInfoPlistFile /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Info.plist /Users/runner/work/xinyu/xinyu/Xinyu/Info.plist (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-infoPlistUtility /Users/runner/work/xinyu/xinyu/Xinyu/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling XinyuApp.swift, GameModels.swift, TaskBank.swift, DemoMode.swift, DemoPreviewRootView.swift, CoupleStore.swift, Palette.swift, GlassComponents.swift, HomeView.swift, SettingsSheetView.swift, CoupleSetupView.swift, CoupleEntryFlow.swift, TruthDareView.swift, BoardGameViewModel.swift, BoardGameView.swift, BoardCellView.swift, BoardTaskSheetView.swift, DiceView.swift, WinnerOverlayView.swift, PlayerBadgeView.swift, AdultGateView.swift, GeneratedAssetSymbols.swift (in target 'Xinyu' from project 'Xinyu')
+
+SwiftDriver\ Compilation\ Requirements Xinyu normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Xinyu -O -whole-module-optimization @/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -F /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64 -c -num-threads 5 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xinyu/xinyu/build_device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xinyu/xinyu/build_device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-generated-files.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-own-target-headers.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu-project-headers.hmap -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-Swift.h -working-directory /Users/runner/work/xinyu/xinyu -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/Xinyu-Swift.h /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-Swift.h (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-Swift.h -o /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/DerivedSources/Xinyu-Swift.h
+
+Copy /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftdoc (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftdoc /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.abi.json (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.abi.json /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftmodule (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftmodule /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftsourceinfo (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftsourceinfo /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Xinyu normal (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -F/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos -filelist /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.swiftmodule @/Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu-linker-args.resp -o /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Xinyu
+
+ExtractAppIntentsMetadata (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.4aZ8fB/Metal.xctoolchain --module-name Xinyu --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.xinyu.coupleplay --output /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Xinyu --dependency-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu_dependency_info.dat --stringsdata-file /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftFileList --metadata-file-list /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Objects-normal/arm64/Xinyu.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-19 10:18:01.500 appintentsmetadataprocessor[14303:46821] Starting appintentsmetadataprocessor export
+2026-12-19 10:18:01.510 appintentsmetadataprocessor[14303:46821] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Xinyu --scan-folder /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Frameworks --scan-folder /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/PlugIns --scan-folder /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/SystemExtensions --scan-folder /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.4aZ8fB/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+GenerateDSYMFile /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app.dSYM /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Xinyu (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Xinyu -o /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app.dSYM
+
+AppIntentsSSUTraining (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Info.plist --temp-dir-path /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/ssu --bundle-id com.xinyu.coupleplay --product-path /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app --extracted-metadata-path /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Metadata.appintents --metadata-file-list /Users/runner/work/xinyu/xinyu/build_device/Build/Intermediates.noindex/Xinyu.build/Release-iphoneos/Xinyu.build/Xinyu.DependencyMetadataFileList --source-file /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app/Info.plist --archive-ssu-assets
+2026-12-19 10:18:01.548 appintentsnltrainingprocessor[14305:46824] Parsing options for appintentsnltrainingprocessor
+2026-12-19 10:18:01.548 appintentsnltrainingprocessor[14305:46824] Starting AppIntents SSU YAML Generation
+2026-12-19 10:18:01.549 appintentsnltrainingprocessor[14305:46824] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-RegisterExecutionPolicyException /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app
+
+Validate /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    builtin-validationUtility /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app -validate-for-store -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app (in target 'Xinyu' from project 'Xinyu')
+    cd /Users/runner/work/xinyu/xinyu
+    /usr/bin/touch -c /Users/runner/work/xinyu/xinyu/build_device/Build/Products/Release-iphoneos/Xinyu.app
+
+** BUILD SUCCEEDED **
+

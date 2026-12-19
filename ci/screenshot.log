@@ -1,0 +1,219 @@
+Monitoring boot status for iPhone 17 Pro (8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F).
+[2026-12-19 10:14:52 +0000] Status=2, isTerminal=NO, Elapsed=00:08.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:06 seconds
+
+[2026-12-19 10:14:53 +0000] Status=2, isTerminal=NO, Elapsed=00:09.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:07 seconds
+
+[2026-12-19 10:14:54 +0000] Status=2, isTerminal=NO, Elapsed=00:10.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:08 seconds
+
+[2026-12-19 10:14:55 +0000] Status=2, isTerminal=NO, Elapsed=00:11.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:09 seconds
+
+[2026-12-19 10:14:56 +0000] Status=2, isTerminal=NO, Elapsed=00:12.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:10 seconds
+
+[2026-12-19 10:14:57 +0000] Status=2, isTerminal=NO, Elapsed=00:13.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:11 seconds
+
+[2026-12-19 10:14:58 +0000] Status=2, isTerminal=NO, Elapsed=00:14.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:12 seconds
+
+[2026-12-19 10:14:59 +0000] Status=2, isTerminal=NO, Elapsed=00:15.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:13 seconds
+
+[2026-12-19 10:15:00 +0000] Status=2, isTerminal=NO, Elapsed=00:16.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:14 seconds
+
+[2026-12-19 10:15:01 +0000] Status=2, isTerminal=NO, Elapsed=00:17.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:15 seconds
+
+[2026-12-19 10:15:02 +0000] Status=2, isTerminal=NO, Elapsed=00:18.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:16 seconds
+
+[2026-12-19 10:15:03 +0000] Status=2, isTerminal=NO, Elapsed=00:19.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:17 seconds
+
+[2026-12-19 10:15:04 +0000] Status=2, isTerminal=NO, Elapsed=00:20.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:18 seconds
+
+[2026-12-19 10:15:05 +0000] Status=2, isTerminal=NO, Elapsed=00:21.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:19 seconds
+
+[2026-12-19 10:15:06 +0000] Status=2, isTerminal=NO, Elapsed=00:22.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:20 seconds
+
+[2026-12-19 10:15:07 +0000] Status=2, isTerminal=NO, Elapsed=00:23.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:21 seconds
+
+[2026-12-19 10:15:08 +0000] Status=2, isTerminal=NO, Elapsed=00:24.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:22 seconds
+
+[2026-12-19 10:15:09 +0000] Status=2, isTerminal=NO, Elapsed=00:25.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:23 seconds
+
+[2026-12-19 10:15:10 +0000] Status=2, isTerminal=NO, Elapsed=00:26.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:24 seconds
+
+[2026-12-19 10:15:11 +0000] Status=2, isTerminal=NO, Elapsed=00:27.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:25 seconds
+
+[2026-12-19 10:15:12 +0000] Status=2, isTerminal=NO, Elapsed=00:28.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:26 seconds
+
+[2026-12-19 10:15:13 +0000] Status=2, isTerminal=NO, Elapsed=00:29.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:27 seconds
+
+[2026-12-19 10:15:14 +0000] Status=2, isTerminal=NO, Elapsed=00:30.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:28 seconds
+
+[2026-12-19 10:15:15 +0000] Status=2, isTerminal=NO, Elapsed=00:31.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:29 seconds
+
+[2026-12-19 10:15:17 +0000] Status=2, isTerminal=NO, Elapsed=00:32.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.securityd.KeychainMigrator (KeychainMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:30 seconds
+
+[2026-12-19 10:15:18 +0000] Status=2, isTerminal=NO, Elapsed=00:34.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.managedconfiguration.migrator (MCProfile.migrator, user-agnostic)
+		Migration Elapsed:00:31 seconds
+
+[2026-12-19 10:15:18 +0000] Status=2, isTerminal=NO, Elapsed=00:34.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.addressbook.migrator (AddressBookLegacy.migrator)
+		Migration Elapsed:00:32 seconds
+
+[2026-12-19 10:15:20 +0000] Status=2, isTerminal=NO, Elapsed=00:36.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.message.LegacyAccountsMigrator (LegacyMessageAccountsMigrator.migrator)
+		Migration Elapsed:00:33 seconds
+
+[2026-12-19 10:15:21 +0000] Status=4, isTerminal=NO, Elapsed=00:37.
+	Waiting on System App
+
+[2026-12-19 10:15:21 +0000] Status=4, isTerminal=NO, Elapsed=00:37.
+	Waiting on System App
+
+[2026-12-19 10:15:22 +0000] Status=4, isTerminal=NO, Elapsed=00:38.
+	Waiting on System App
+
+[2026-12-19 10:15:23 +0000] Status=4, isTerminal=NO, Elapsed=00:39.
+	Waiting on System App
+
+[2026-12-19 10:15:24 +0000] Status=4, isTerminal=NO, Elapsed=00:40.
+	Waiting on System App
+
+[2026-12-19 10:15:29 +0000] Status=4294967295, isTerminal=YES, Elapsed=00:44.
+	Finished
+
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/01_home.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/02_setup_truth.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/03_truth_basic.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/04_truth_medium.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/05_truth_adult.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/06_dare_medium.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/07_board.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/08_board_preview.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/09_board_task.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/10_board_adult.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/11_adult_gate.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/12_winner.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/13_settings.png
+Note: No display specified. Defaulting to display: 4F5E5BC8-5877-4338-ADCA-0B438E139D77 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/xinyu/xinyu/ci/screenshots/14_setup_board.png
+Using simulator: iPhone 17 Pro (com.apple.CoreSimulator.SimRuntime.iOS-26-5) 8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F
+Booting simulator…
+Installing /Users/runner/work/xinyu/xinyu/build_sim/Build/Products/Debug-iphonesimulator/Xinyu.app…
+[01_home] launch(home) -> com.xinyu.coupleplay: 8702
+[01_home] saved 01_home.png (3817800 bytes)
+[02_setup_truth] launch(setup_truth) -> com.xinyu.coupleplay: 9383
+[02_setup_truth] saved 02_setup_truth.png (3646744 bytes)
+[03_truth_basic] launch(truth_basic) -> com.xinyu.coupleplay: 9484
+[03_truth_basic] saved 03_truth_basic.png (3603240 bytes)
+[04_truth_medium] launch(truth_medium) -> com.xinyu.coupleplay: 9517
+[04_truth_medium] saved 04_truth_medium.png (3573448 bytes)
+[05_truth_adult] launch(truth_adult) -> com.xinyu.coupleplay: 10104
+[05_truth_adult] saved 05_truth_adult.png (3546993 bytes)
+[06_dare_medium] launch(dare_medium) -> com.xinyu.coupleplay: 10200
+[06_dare_medium] saved 06_dare_medium.png (3575503 bytes)
+[07_board] launch(board) -> com.xinyu.coupleplay: 10229
+[07_board] saved 07_board.png (3903935 bytes)
+[08_board_preview] launch(board_preview) -> com.xinyu.coupleplay: 10881
+[08_board_preview] saved 08_board_preview.png (3440750 bytes)
+[09_board_task] launch(board_task) -> com.xinyu.coupleplay: 11043
+[09_board_task] saved 09_board_task.png (3406367 bytes)
+[10_board_adult] launch(board_adult) -> com.xinyu.coupleplay: 11640
+[10_board_adult] saved 10_board_adult.png (3409279 bytes)
+[11_adult_gate] launch(adult_gate) -> com.xinyu.coupleplay: 12032
+[11_adult_gate] saved 11_adult_gate.png (3558519 bytes)
+[12_winner] launch(winner) -> com.xinyu.coupleplay: 12061
+[12_winner] saved 12_winner.png (2912386 bytes)
+[13_settings] launch(settings) -> com.xinyu.coupleplay: 12758
+[13_settings] saved 13_settings.png (3591162 bytes)
+[14_setup_board] launch(setup_board) -> com.xinyu.coupleplay: 12783
+[14_setup_board] saved 14_setup_board.png (3643490 bytes)
+All screenshots captured.
