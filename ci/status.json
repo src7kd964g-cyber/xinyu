@@ -1,6 +1,6 @@
 {
-  "state": "running",
-  "stage": "build",
+  "state": "success",
+  "stage": "done",
   "run_id": "50475867010",
   "run_number": "3"
 }
