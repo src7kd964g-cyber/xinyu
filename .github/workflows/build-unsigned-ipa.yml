@@ -1,0 +1,153 @@
+name: Build Render Package
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'source.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: xinyu-ci
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Sync source tree from package
+        run: |
+          set -euo pipefail
+          mkdir -p ci
+          printf '{\n  "state": "running",\n  "stage": "sync",\n  "run_id": "%s",\n  "run_number": "%s"\n}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_NUMBER" > ci/status.json
+          URL="$(tr -d '\r\n' < source.txt)"
+          echo "Downloading source package: $URL"
+          curl -fL --retry 3 --retry-delay 2 -o /tmp/xinyu-src.zip "$URL"
+          rm -rf /tmp/xinyu-src && mkdir -p /tmp/xinyu-src
+          unzip -q /tmp/xinyu-src.zip -d /tmp/xinyu-src
+          rsync -a --exclude='.github' /tmp/xinyu-src/Xinyu/ ./
+          cp Xinyu/Assets.xcassets/AppIcon.appiconset/Icon-40@2x.png ci/probe.png
+          git add -A
+          git commit -m "ci: sync source tree [skip ci]" || true
+          git push origin HEAD:main
+
+      - name: Build, render and package
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p ci/screenshots
+          write_status() {
+            printf '{\n  "state": "%s",\n  "stage": "%s",\n  "run_id": "%s",\n  "run_number": "%s"\n}\n' "$1" "$2" "$GITHUB_RUN_ID" "$GITHUB_RUN_NUMBER" > ci/status.json
+          }
+          finish_ci() {
+            git add -A ci
+            git commit -m "ci: $1 [skip ci]" || true
+            git push origin HEAD:main
+          }
+
+          echo "=== 1/3 Simulator build ==="
+          xcodebuild \
+            -project Xinyu.xcodeproj \
+            -scheme Xinyu \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build_sim \
+            CODE_SIGNING_ALLOWED=NO \
+            build > ci/build_sim.log 2>&1
+          code=$?
+          if [ "$code" -ne 0 ]; then
+            grep -nE "error:|fatal error:|BUILD FAILED" ci/build_sim.log | tail -150 > ci/errors.log || true
+            tail -n 80 ci/build_sim.log >> ci/errors.log
+            write_status failure simulator_build
+            finish_ci "simulator build failed"
+            exit 1
+          fi
+          echo "Simulator build OK"
+
+          echo "=== 2/3 Screenshots ==="
+          APP_PATH="$(find build_sim/Build/Products/Debug-iphonesimulator -maxdepth 1 -name 'Xinyu.app' -type d | head -n 1)"
+          echo "APP_PATH=$APP_PATH"
+          if [ -n "$APP_PATH" ]; then
+            python3 scripts/ci_screenshots.py "$APP_PATH" ci/screenshots > ci/screenshot.log 2>&1
+            code=$?
+          else
+            echo "Xinyu.app not found" > ci/screenshot.log
+            code=1
+          fi
+          if [ "$code" -ne 0 ]; then
+            tail -n 100 ci/screenshot.log > ci/errors.log || true
+            write_status failure screenshots
+            finish_ci "screenshots failed"
+            exit 1
+          fi
+          echo "Screenshots OK"
+          ls -lh ci/screenshots
+
+          echo "=== 3/3 Device build ==="
+          xcodebuild \
+            -project Xinyu.xcodeproj \
+            -scheme Xinyu \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build_device \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build > ci/build_device.log 2>&1
+          code=$?
+          if [ "$code" -ne 0 ]; then
+            grep -nE "error:|fatal error:|BUILD FAILED|The following build commands failed" ci/build_device.log | tail -150 > ci/errors.log || true
+            tail -n 80 ci/build_device.log >> ci/errors.log
+            write_status failure device_build
+            finish_ci "device build failed"
+            exit 1
+          fi
+          echo "Device build OK"
+          DEVICE_APP="$(find build_device/Build/Products/Release-iphoneos -maxdepth 1 -name 'Xinyu.app' -type d | head -n 1)"
+          echo "DEVICE_APP=$DEVICE_APP"
+          rm -rf Payload ci/Xinyu-unsigned.ipa
+          mkdir Payload
+          cp -R "$DEVICE_APP" Payload/
+          if ! zip -qry ci/Xinyu-unsigned.ipa Payload; then
+            rm -rf Payload
+            write_status failure package
+            finish_ci "ipa packaging failed"
+            exit 1
+          fi
+          rm -rf Payload
+          shasum -a 256 ci/Xinyu-unsigned.ipa | awk '{print $1}' > ci/ipa.sha256
+          ls -lh ci/Xinyu-unsigned.ipa
+          write_status success done
+          finish_ci "screenshots and unsigned ipa ready"
+
+      - name: Upload screenshots artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xinyu-screenshots
+          path: ci/screenshots/*.png
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Upload unsigned IPA artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xinyu-unsigned-ipa
+          path: ci/Xinyu-unsigned.ipa
+          if-no-files-found: ignore
+          retention-days: 30
