@@ -6,7 +6,10 @@ on:
     branches:
       - main
     paths:
-      - 'source.txt'
+      - 'Xinyu/**'
+      - 'Xinyu.xcodeproj/**'
+      - 'scripts/ci_screenshots.py'
+      - '.github/workflows/build-unsigned-ipa.yml'
 
 permissions:
   contents: write
@@ -28,22 +31,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Sync source tree from package
-        run: |
-          set -euo pipefail
-          mkdir -p ci
-          printf '{\n  "state": "running",\n  "stage": "sync",\n  "run_id": "%s",\n  "run_number": "%s"\n}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_NUMBER" > ci/status.json
-          URL="$(tr -d '\r\n' < source.txt)"
-          echo "Downloading source package: $URL"
-          curl -fL --retry 3 --retry-delay 2 -o /tmp/xinyu-src.zip "$URL"
-          rm -rf /tmp/xinyu-src && mkdir -p /tmp/xinyu-src
-          unzip -q /tmp/xinyu-src.zip -d /tmp/xinyu-src
-          rsync -a --exclude='.github' /tmp/xinyu-src/Xinyu/ ./
-          cp Xinyu/Assets.xcassets/AppIcon.appiconset/Icon-40@2x.png ci/probe.png
-          git add -A
-          git commit -m "ci: sync source tree [skip ci]" || true
-          git push origin HEAD:main
-
       - name: Build, render and package
         shell: bash
         run: |
@@ -57,6 +44,11 @@ jobs:
             git commit -m "ci: $1 [skip ci]" || true
             git push origin HEAD:main
           }
+
+          write_status running build
+          git add ci/status.json
+          git commit -m "ci: workflow running [skip ci]" || true
+          git push origin HEAD:main || true
 
           echo "=== 1/3 Simulator build ==="
           xcodebuild \
@@ -81,12 +73,12 @@ jobs:
           echo "=== 2/3 Screenshots ==="
           APP_PATH="$(find build_sim/Build/Products/Debug-iphonesimulator -maxdepth 1 -name 'Xinyu.app' -type d | head -n 1)"
           echo "APP_PATH=$APP_PATH"
-          if [ -n "$APP_PATH" ]; then
-            python3 scripts/ci_screenshots.py "$APP_PATH" ci/screenshots > ci/screenshot.log 2>&1
-            code=$?
-          else
+          if [ -z "$APP_PATH" ]; then
             echo "Xinyu.app not found" > ci/screenshot.log
             code=1
+          else
+            python3 scripts/ci_screenshots.py "$APP_PATH" ci/screenshots > ci/screenshot.log 2>&1
+            code=$?
           fi
           if [ "$code" -ne 0 ]; then
             tail -n 100 ci/screenshot.log > ci/errors.log || true
