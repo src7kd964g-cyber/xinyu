@@ -1,0 +1,49 @@
+name: Import IPA (one-shot)
+
+# 一次性任务：把 v1.3 无签名安装包导入仓库的 ipa/ 目录。
+# 触发方式：本文件被推送到 main 时自动运行一次；导入完成后本文件可以删除。
+on:
+  push:
+    paths:
+      - .github/workflows/import-ipa.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: github.repository == 'src7kd964g-cyber/xinyu'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download IPA
+        run: |
+          set -euo pipefail
+          mkdir -p ipa
+          curl -fL --retry 3 --retry-delay 5 -o "ipa/Xinyu-v1.3-unsigned.ipa" \
+            "https://aka.doubaocdn.com/s/JxxjYrCCZ6"
+          ls -l ipa/
+          sha256sum ipa/Xinyu-v1.3-unsigned.ipa
+
+      - name: Verify and commit
+        run: |
+          set -euo pipefail
+          EXPECTED="0eeaa85ca8542ec315b539af1b4b34d50c57b78a8823b6eab582f37e6aba4043"
+          ACTUAL="$(sha256sum ipa/Xinyu-v1.3-unsigned.ipa | awk '{print $1}')"
+          echo "expected=$EXPECTED"
+          echo "actual=$ACTUAL"
+          if [ "$ACTUAL" != "$EXPECTED" ]; then
+            echo "::error::IPA hash mismatch, abort"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ipa/Xinyu-v1.3-unsigned.ipa
+          if git diff --cached --quiet; then
+            echo "no change, skip"
+            exit 0
+          fi
+          git commit -m "chore(ipa): 导入 v1.3 无签名安装包"
+          git push origin HEAD:main
