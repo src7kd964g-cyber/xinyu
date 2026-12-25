@@ -1,10 +1,14 @@
-# 心屿 · 情侣游戏 iOS 第一版
+# 心屿 · 情侣游戏 iOS（v1.3）
 
 一款原生 SwiftUI 的 iPhone 双人小游戏 App：**真心话 · 大冒险** + **情侣飞行棋**。  
-整体采用深色极光背景、Apple 风格毛玻璃卡片、渐变光晕与弹性动效；无账号、无联网、无广告，昵称只保存在本机。
+深色极光背景、Apple 风格毛玻璃卡片、渐变光晕与弹性动效；无账号、无联网、无广告，昵称只保存在本机。
 
-> App 显示名：**心屿** ｜ Bundle ID：`com.xinyu.coupleplay` ｜ 最低系统：**iOS 16.0** ｜ 仅 iPhone 竖屏  
-> 仓库：`https://github.com/src7kd964g-cyber/xinyu`（Private）
+> App 显示名：**心屿** ｜ Bundle ID：`com.xinyu.coupleplay` ｜ 当前版本：**v1.3（build 4）** ｜ 最低系统：**iOS 16.0** ｜ 仅 iPhone 竖屏  
+> 仓库（已公开）：`https://github.com/src7kd964g-cyber/xinyu`
+
+**下载安装包（未签名，需要自己签一次）**：[`ipa/Xinyu-v1.3-unsigned.ipa`](ipa/Xinyu-v1.3-unsigned.ipa) ｜ 4.3 MB ｜ sha256 `0eeaa85c…a4043`
+
+> 不会签名？直接跳到 **第五节：用轻松签（ESign）签名安装**——全程只用手机，不需要电脑。
 
 ---
 
@@ -19,19 +23,20 @@
 
 ### 2. 真心话 · 大冒险
 
-- **1000 条原创中文题目**，全部在 `Xinyu/Resources/tasks.json`，和飞行棋共用同一个题库：
+- **v1.3 安装包内置 1560 条中文题目**，和飞行棋共用同一个题库：
 
 | 类型 | 基础 | 中等 | 18+ | 合计 |
 |---|---:|---:|---:|---:|
-| 真心话 | 200 | 200 | 100 | 500 |
-| 大冒险 | 200 | 200 | 100 | 500 |
-| 合计 | 400 | 400 | 200 | **1000** |
+| 真心话 | 400 | 150 | 260 | 810 |
+| 大冒险 | 400 | 150 | 200 | 750 |
+| 合计 | 800 | 300 | 460 | **1560** |
 
 - 可随时切换：真心话 / 大冒险 × 基础 / 中等 / 18+。
 - 抽题会避开最近 80 条，避免连续重复；支持「换一题」。
 - 两人轮换：顶部可切换当前抽题的人；「完成 · 换人」会累计完成数并切到下一位。
 - 18+ 首次选择时弹出成年确认页：双方已成年、彼此自愿、随时可说停；可在首页设置里重新锁定。
 - 18+ 内容定位为 **暧昧、亲密互动向**（拥抱、亲吻、悄悄话、氛围感），不含露骨描写。
+- 仓库源码里的 `Xinyu/Resources/tasks.json` 是 1000 条基线版本，想自己改题库就改它，再重新构建。
 
 ### 3. 情侣飞行棋
 
@@ -56,9 +61,9 @@
 
 ---
 
-## 二、真实模拟器渲染截图（全部 14 个页面）
+## 二、真实模拟器渲染截图（14 个页面）
 
-由 GitHub Actions 的 macOS 运行器启动 iPhone 模拟器、安装并运行 App 后逐页截取，原图位于 [`ci/screenshots/`](ci/screenshots/)：
+由 GitHub Actions 的 macOS 运行器启动 iPhone 模拟器、安装并运行 App 后逐页截取，原图位于 [`ci/screenshots/`](ci/screenshots/)，以后续版本重新构建后的最新图为准：
 
 | 页面 | 截图 |
 |---|---|
@@ -92,45 +97,32 @@ Xinyu/
 │   ├── Theme/
 │   │   ├── Palette.swift
 │   │   └── GlassComponents.swift    # 极光背景、毛玻璃卡片、按钮样式
-│   ├── Views/
-│   │   ├── HomeView.swift
-│   │   ├── SettingsSheetView.swift
-│   │   ├── CoupleSetupView.swift    # 两个昵称必填门槛
-│   │   ├── CoupleEntryFlow.swift    # 昵称页 → 对应游戏
-│   │   ├── TruthDareView.swift
-│   │   ├── Components/
-│   │   │   ├── PlayerBadgeView.swift
-│   │   │   └── AdultGateView.swift
-│   │   └── Board/
-│   │       ├── BoardGameView.swift
-│   │       ├── BoardGameViewModel.swift
-│   │       ├── BoardCellView.swift
-│   │       ├── BoardTaskSheetView.swift
-│   │       ├── DiceView.swift
-│   │       └── WinnerOverlayView.swift
-│   ├── Resources/tasks.json         # 1000 条题库
+│   ├── Views/                       # 首页、昵称门槛、真心话大冒险、设置、飞行棋
+│   ├── Resources/tasks.json         # 1000 条基线题库（安装包内为 1560 条）
 │   └── Assets.xcassets/             # AppIcon、AppMark、HeroHearts、颜色
-├── .github/workflows/build-unsigned-ipa.yml  # 云端编译 + 模拟器截图 + 无签名 IPA
+├── ipa/
+│   └── Xinyu-v1.3-unsigned.ipa      # v1.3（build 4）无签名安装包，下载后自己签
+├── .github/workflows/
+│   ├── build-unsigned-ipa.yml       # 云端编译 + 模拟器截图 + 无签名 IPA
+│   └── import-ipa.yml               # 一次性工作流：把手工构建的 IPA 导入 ipa/
 ├── scripts/ci_screenshots.py        # 启动模拟器并逐页截图
 ├── scripts/build_unsigned_ipa.sh    # macOS 本地一键打包
 ├── ci/                              # 云端产物：截图、日志、无签名 IPA、状态
-└── docs/爱思助手自签安装教程.md
+└── docs/
+    ├── 轻松签签名安装教程.md          # 手机端签名完整教程（推荐）
+    └── 爱思助手自签安装教程.md        # 电脑 + 免费 Apple ID 的备选方案
 ```
 
 ---
 
-## 四、怎么得到可以自签的 IPA（不需要 Mac）
+## 四、安装包从哪来（三条路）
 
-工程已接入 GitHub Actions：**Build Render Package**。每次推送到 `main` 且改动 `Xinyu/`、工程文件或截图脚本，或手动 `Actions → Build Render Package → Run workflow`，都会自动：
-
-1. 在 `macos-latest` 上编译 iOS 模拟器版本；
-2. 启动 iPhone 模拟器，安装 App，并逐页渲染 14 张截图保存到 `ci/screenshots/`；
-3. 编译 `iphoneos` Release 版本并打成无签名 IPA：`ci/Xinyu-unsigned.ipa`；
-4. 把截图与 IPA 同时上传为 Actions Artifacts（`xinyu-screenshots`、`xinyu-unsigned-ipa`），并回写 `ci/status.json`。
-
-最新构建状态见 [`ci/status.json`](ci/status.json)，最新安装包见 [`ci/Xinyu-unsigned.ipa`](ci/Xinyu-unsigned.ipa)。
-
-如果要在 Mac 本地编译（Xcode 15+）：
+1. **直接用仓库里的包**：下载 [`ipa/Xinyu-v1.3-unsigned.ipa`](ipa/Xinyu-v1.3-unsigned.ipa)（无签名，4.3 MB），签完就能装。
+2. **让云端重新编一个**：`Actions → Build Render Package → Run workflow`，或推送到 `main` 且改动 `Xinyu/`、工程文件或截图脚本时自动跑：
+   - 在 `macos-latest` 上编模拟器版、逐页渲 14 张截图到 `ci/screenshots/`；
+   - 编 `iphoneos` Release 并打成无签名 IPA：`ci/Xinyu-unsigned.ipa`；
+   - 同时上传 Artifacts（`xinyu-screenshots`、`xinyu-unsigned-ipa`）并回写 `ci/status.json`。
+3. **在 Mac 本地编**（Xcode 15+）：
 
 ```bash
 cd Xinyu
@@ -138,33 +130,120 @@ chmod +x scripts/build_unsigned_ipa.sh
 ./scripts/build_unsigned_ipa.sh
 ```
 
-成功后在 `dist/Xinyu-unsigned.ipa` 找到无签名 IPA。
+成功后在 `dist/Xinyu-unsigned.ipa` 找到无签名 IPA（`dist/` 不进仓库）。
 
 ---
 
-## 五、爱思助手自签安装（简版）
+## 五、用轻松签（ESign）签名安装（手机就能搞定）
 
-1. 电脑安装并打开 **爱思助手**，用数据线连接 iPhone，手机上点「信任此电脑」。
-2. 进入 **工具箱 → IPA 签名**（不同版本可能叫「IPA 签名 / 苹果 ID 自签」）。
-3. 点「添加 IPA 文件」，选择 `Xinyu-unsigned.ipa`。
-4. 点「添加 Apple ID」，登录你的 Apple ID（免费账号即可；按提示完成双重验证）。
-5. 点「开始签名」，等待提示签名成功。
-6. 签名成功后，用爱思助手把已签名应用安装到连接的 iPhone；或到「我的设备 → 应用游戏 → 导入安装」选择签名后的 IPA。
-7. iPhone 首次打开若提示「未受信任的开发者」：  
-   **设置 → 通用 → VPN 与设备管理 → 开发者 App → 选择你的 Apple ID → 信任**。
-8. iOS 16 及以上若提示需要开发者模式：  
-   **设置 → 隐私与安全性 → 开发者模式 → 打开 → 重启手机**。
+### 0. 先看懂：签名 = 证书 + 描述文件 + IPA
 
-更详细的常见问题见 `docs/爱思助手自签安装教程.md`。
+轻松签就是装在 iPhone 上的签名工具，干的事和电脑上的爱思一样：拿**证书**给 App 盖章。你需要三样东西：
+
+| 东西 | 文件形态 | 从哪来 |
+|---|---|---|
+| 证书 | `xxx.p12` + 一个密码 | 证书站 / 开发者账号，按设备 UDID 绑定 |
+| 描述文件 | `xxx.mobileprovision` | 和证书一起下发，通常打包在同一个 zip 里 |
+| 安装包 | `Xinyu-v1.3-unsigned.ipa` | 本仓库 `ipa/` 目录 |
+
+### 1. 把轻松签装上
+
+1. iPhone 用 **Safari** 打开轻松签官网 `https://esign.yyyue.xyz`，点安装。
+2. 提示「此网站正尝试下载一个配置描述文件」→ 允许 → 弹窗点「关闭」。
+3. **设置 → 通用 → VPN 与设备管理 → 已下载的描述文件 → 安装 → 输锁屏密码 → 安装**。
+4. 回桌面出现 **轻松签** 图标。首次打开若提示「未受信任的企业级开发者」：设置 → 通用 → VPN 与设备管理 → 点对应企业名称 → 信任。
+5. 打不开、提示「无法验证 App」多半是被掉签了：换官网备用地址重装，或看第 8 节处理掉签。
+
+> 官网此前公告过服务器即将到期、不再续费。如果站点打不开，去官方渠道的分发页/网盘找安装包，别从来路不明的第三方站下。
+
+### 2. 下载证书和描述文件
+
+证书分两种，按自己情况挑：
+
+| 类型 | 价格 | 有效期 | 说明 |
+|---|---|---|---|
+| 免费共享证书 | 0 元 | 几天～几周，随时被吊销 | 一堆人共用同一张，掉签快，签到一半失败很常见 |
+| 个人证书（绑定自己 UDID） | 几十元 | 通常 1 年 | 只绑你这一台，最稳，推荐 |
+
+操作（以发证方页面为准，各站按钮文案略有差别）：
+
+1. 先取 **UDID**：在发证方页面点「获取 UDID」→ Safari 下载一个描述文件 → 设置里安装 → 页面自动回传并显示你的 UDID（也可以在轻松签的设备信息里复制）。
+2. 提交 UDID 后点「操作 → 下载证书和描述文件」，得到一个 zip。
+3. 用「文件」App 解压，里面有 `xxx.p12` 和 `xxx.mobileprovision`，**把 p12 密码记下来**（发证方会给，一般是 UDID 或页面上的随机密码）。
+4. 证书必须绑定**你这台设备的 UDID**，否则后面签名成功、安装也会失败。
+
+### 3. 网络 / VPN 这一关
+
+- 官网和证书站大多在境外，国内网络经常打不开或下载到一半断掉；先换网络（Wi-Fi / 蜂窝）再试，必要时借助能访问境外站点的网络环境。
+- 安装描述文件时系统走的是「VPN」通道，所以设置里那一栏叫 **VPN 与设备管理**——这是正常的，不代表你装了梯子。
+- 反过来注意：真正开着的代理 / VPN 要在**安装描述文件和点签名之前关掉**，否则描述文件可能装不上、证书校验容易失败。
+- zip 下载完先存到「文件 → 我的 iPhone」里，别留在 Safari 的临时下载目录，否则过一会儿就找不到文件了。
+
+### 4. 打开开发者模式（iOS 16 及以上必须）
+
+1. **设置 → 隐私与安全性 → 拉到最底 → 开发者模式 → 打开**。
+2. 系统要求重启 → 重启解锁后弹「要打开开发者模式吗？」→ 点「打开」→ 输锁屏密码。
+3. 如果列表里**根本没有「开发者模式」**：先随便装一次带开发者签名的 App（比如先把心屿签一次装上、点一下图标），开关才会出现，再回来打开。
+4. 装完 App 点开闪退，第一件事就是回来确认这个开关是开的。
+
+### 5. 导入证书和 IPA
+
+**证书：**
+
+1. 打开轻松签 → 底部「证书」→ 右上角「+」→ 导入证书文件。
+2. 先选 `xxx.p12`，输入 p12 密码；再选 `xxx.mobileprovision`，两者会自动配对。
+3. 卡片上会显示到期时间——离到期太近就换一张，别拿快过期的签。
+
+**IPA（三选一）：**
+
+- **Safari 下载**：打开仓库 `ipa/Xinyu-v1.3-unsigned.ipa` → 点 Download → 完成后到「文件 → 下载」长按文件 → 共享 → 轻松签。
+- **文件 App**：长按 ipa → 共享 → 轻松签。
+- **微信 / QQ**：传到手机 → 用其他应用打开 → 轻松签。
+
+### 6. 开始签名
+
+1. 底部「应用」→ 切到 **未签名** 列表 → 点「心屿」。
+2. 弹窗里：
+   - 证书：选刚导入的那张；
+   - 可改 App 显示名、图标、Bundle ID —— **Bundle ID 保持 `com.xinyu.coupleplay` 不动**，覆盖安装才能保住原来的昵称和 18+ 设置；
+   - 其他注入/重签名选项用默认即可。
+3. 点「签名」→ 等进度条走完（十几秒到一分钟），成功后 App 会从「未签名」移到 **已签名**。
+
+### 7. 安装并信任
+
+1. 「已签名」里点刚签好的「心屿」→ 安装。
+2. 桌面出现图标后**先别急着开**：**设置 → 通用 → VPN 与设备管理** → 在「企业级 App」或「开发者 App」里找到刚信任的证书名 → 点进去 → **信任**。
+3. 回桌面打开心屿。首次可能弹权限提示，正常允许即可（App 本身不联网）。
+
+### 8. 掉签与续期
+
+- **免费共享证书**：几天到几周就掉签，表现是点图标闪退 / 提示「无法验证 App」。处理：换一张证书 → 重新签名 → 覆盖安装（数据还在）。
+- **个人证书**：一年内基本不用管，到期前换新证书重签一次。
+- 想彻底不用折腾签名，只有上架 App Store，或用付费开发者账号（99 美元/年）。
+
+> 备选方案：**爱思助手 + 免费 Apple ID**，需要电脑和数据线，签出来 7 天有效，详见 [`docs/爱思助手自签安装教程.md`](docs/爱思助手自签安装教程.md)。  
+> 完整版教程（含报错对照表）见 [`docs/轻松签签名安装教程.md`](docs/轻松签签名安装教程.md)。
 
 ---
 
-## 六、常见问题
+## 六、更新日志
 
-- **免费 Apple ID 签名能用多久？** 通常 7 天；到期后重新签名安装即可。想长期使用需要加入 Apple Developer Program 的付费账号签名。
-- **提示 Bundle ID 冲突 / 无法创建描述文件？** 把工程 Target 的 `PRODUCT_BUNDLE_IDENTIFIER`（当前 `com.xinyu.coupleplay`）改成带自己名字/数字的唯一 ID，例如 `com.xinyu.coupleplay.2026`，重新触发云端构建后再签。
-- **题库能改吗？** 能，直接编辑 `Xinyu/Resources/tasks.json`，保持 `truth/dare` 与 `basic/medium/adult` 结构和条目数即可；飞行棋自动使用更新后的共享题库。
-- **18+ 能关掉吗？** 首页右上角齿轮 → 「18+ 亲密限定」卡片里点「重新锁定 18+ 内容」。锁定后再次选择 18+ 会重新要求成年确认。
+| 版本 | 构建时间 | 主要变化 |
+|---|---|---|
+| **v1.3（build 4）** | 2026-12-19 | 题库扩充到 1560 条（真心话 810 / 大冒险 750）；版本号升到 1.3 / build 4；安装包放入 `ipa/` 目录 |
+| v1.0（build 1） | 2026-12-19 | 第一版：昵称门槛、真心话大冒险 1000 条、8×8 飞行棋、14 页截图、云端无签名打包 |
+
+---
+
+## 七、常见问题
+
+- **签名一定要电脑吗？** 不用。轻松签全程在 iPhone 上完成，见第五节。
+- **覆盖安装会丢数据吗？** 同 Bundle ID 覆盖安装会保留 `UserDefaults`（昵称、18+ 开关）；把 App 删掉再装才会清空。
+- **提示「Bundle ID 冲突 / 无法创建描述文件」？** 把工程 Target 的 `PRODUCT_BUNDLE_IDENTIFIER`（当前 `com.xinyu.coupleplay`）改成唯一 ID，例如 `com.xinyu.coupleplay.2026`，重新构建后再签。
+- **安装时报「无法安装此 App / 证书无效」？** 三种原因：证书没绑你这台设备的 UDID、证书已被吊销、描述文件过期。换一张证书重来即可。
+- **免费 Apple ID 签名（爱思助手）能用多久？** 7 天，到期重签。
+- **题库能改吗？** 能，直接编辑 `Xinyu/Resources/tasks.json`，保持 `truth/dare` 与 `basic/medium/adult` 结构即可；飞行棋自动使用更新后的共享题库。
+- **18+ 能关掉吗？** 首页右上角齿轮 →「18+ 亲密限定」卡片里点「重新锁定 18+ 内容」。锁定后再次进入 18+ 会重新要求成年确认。
 - **数据会上传吗？** 不会。没有网络请求，没有账号系统；昵称、18+ 开关只存在本机 `UserDefaults`。
-- **为什么最低 iOS 16.0？** 使用了 `.presentationDetents`、`.scrollDismissesKeyboard`、Canvas 动效等 iOS 16 API；iPhone 8 及之后机型均支持升级到 iOS 16。
+- **为什么最低 iOS 16.0？** 用了 `.presentationDetents`、`.scrollDismissesKeyboard`、Canvas 动效等 iOS 16 API；iPhone 8 及之后机型均可升级到 iOS 16。
 - **模拟器截图模式会影响正常使用吗？** 不会。只有启动参数带 `-demoScreen` 时才进入演示状态，正常打开始终从首页开始。
